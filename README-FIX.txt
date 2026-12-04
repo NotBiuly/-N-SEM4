@@ -1,0 +1,1 @@
+Overwrite index.html and assets/app.js in the deployed Public Project folder. Keep config.js and database unchanged. This patch reports the failing stage instead of silently displaying Visitor; it does not grant access if synchronization fails. Refresh after deployment.
